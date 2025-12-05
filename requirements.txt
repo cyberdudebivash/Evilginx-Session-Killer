@@ -1,0 +1,4 @@
+PyQt6
+browser-cookie3
+requests
+psutil
